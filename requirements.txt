@@ -1,5 +1,5 @@
 coverage==7.18.0
-PyYAML==6.0.4
+PyYAML==6.0.5
 pytest==9.2.0
 pytest-cov==7.1.0
 scapy==2.8.0
